@@ -5,10 +5,11 @@
 
 ## 结构
 
-- `index.html` 单页:首屏(定位=象棋变种合集) → 玩法(六款变种各一张卡) → 大厅(人机/匹配/好友房/排行/卡片) → 截图 → 贡献排行榜 → 请开发者喝咖啡 → 页脚
+- `index.html` 单页:首屏(定位=象棋变种合集) → 玩法(六款变种各一张卡,三友棋卡配两版本棋盘图) → 怎么玩(人机/匹配/好友房/排行) → 截图 → 贡献排行榜 → 请开发者喝咖啡 → 页脚
 - `assets/site.css` 样式(纸色底 + 墨 + 朱砂,手机优先)
 - `assets/supporters.js` **贡献排行榜数据**(董事长手填,见文件头注释) + 渲染
 - `assets/coffee-*.svg` 赞赏码/收款码**占位图**,拿到真实图片后替换并改 `index.html` 里两处 `src`
+- `assets/board-classic.jpg` 无山海城版棋盘(裁自分享图 share_invite) / `board-shanhai.jpg` 山海城版棋盘(真机截图 p3_03_entry 裁切)
 - `assets/` 其余为游戏图标/棋盘/截图(来自 dingqi 仓)
 - `.nojekyll` 关闭 GitHub 默认 Jekyll 处理
 - `CNAME` 自定义域名时再加(见下)

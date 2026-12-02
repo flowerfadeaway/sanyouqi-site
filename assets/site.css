@@ -76,6 +76,15 @@ a { color: inherit; }
 .card ul ul { margin: 6px 0 0 16px; }
 .card ul ul li { margin-top: 4px; }
 .card.wide { grid-column: 1 / -1; }
+/* 棋盘对照图（三友棋两版本） */
+.boards { display: grid; gap: 12px; margin: 14px 0 6px; }
+@media (min-width: 560px) { .boards { grid-template-columns: 1fr 1fr; } }
+.boards figure { text-align: center; }
+.boards img {
+  width: 100%; border-radius: 14px;
+  border: 1px solid #e6dcc9; background: #fffdf8;
+}
+.boards figcaption { font-size: 12.5px; color: #6f665b; margin-top: 6px; }
 
 /* 步骤 */
 .steps { counter-reset: s; margin-top: 18px; display: grid; gap: 12px; }
