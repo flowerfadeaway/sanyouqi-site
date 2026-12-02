@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>三友棋 · 三人象棋，来对弈</title>
+<meta name="description" content="三友棋——源于河北定州的三人象棋（鼎棋）微信小游戏。三方在棋盘上三足鼎立；人机对战、在线匹配、好友建房，另有蜗角棋、暗棋、一统棋、五虎棋、三国演弈等多种玩法。">
+<meta property="og:title" content="三友棋 · 三人象棋，来对弈">
+<meta property="og:description" content="三方在棋盘上三足鼎立。人机对战、在线匹配、好友建房，七种玩法。">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">三友棋</div>
+    <nav>
+      <a href="#play">玩法</a>
+      <a href="#contributors">贡献榜</a>
+      <a href="#coffee">喝咖啡</a>
+    </nav>
+  </div>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <img class="icon" src="assets/logo.png" alt="三友棋图标" width="84" height="84">
+    <h1>三友棋</h1>
+    <p class="sub">三人象棋，来对弈<span class="red">。</span></p>
+    <p class="lead">三人象棋（又称鼎棋）的微信小游戏。鼎棋棋具承袭清代「三国象戏」，1980 年代于河北定州复兴定型，现为河北省非物质文化遗产。三方各执一色，坐镇魏、蜀、吴。</p>
+    <a class="btn btn-primary" href="#play">看看怎么玩</a>
+    <!-- TODO: 拿到微信小游戏码后，把上面按钮换成「微信扫码玩」+ 小游戏码图片 -->
+    <p class="hint">微信里搜索「三友棋」即可开玩</p>
+    <div class="trust">
+      <span>免费</span><span>无内购</span><span>人机 · 匹配 · 好友房</span><span>7 种玩法</span>
+    </div>
+    <figure class="board">
+      <img src="assets/hero.jpg" alt="三友棋棋盘：魏、蜀、吴三方鼎立，三条河界名为祁山、赤壁、荆州" width="1000" height="800">
+      <figcaption>三足鼎立 · 邀你对弈</figcaption>
+    </figure>
+  </section>
+
+  <!-- 玩法 -->
+  <section class="section" id="play">
+    <div class="section-label">玩 法</div>
+    <h2>一桌三国，七种下法</h2>
+    <p class="lead">棋类大厅里现有七种玩法，每一种都能和电脑下；三友棋、暗棋、三国演弈还可以在线匹配或拉好友开房。</p>
+
+    <div class="cards">
+
+      <div class="card wide">
+        <h3><span class="dot"></span>三友棋 · 三人象棋</h3>
+        <p>三个玩家、一副棋盘，把中国象棋下成三国。有两个版本：<b>无山海城版</b>是经典三人象棋；<b>山海城版</b>在同样的棋盘上叠加山、城、海地形，加入新子种与新规则。</p>
+        <ul>
+          <li><b>棋盘</b>：135 个点位，三方阵地旋转对称，每方阵地相当于半盘中国象棋。</li>
+          <li><b>棋子</b>：无山海城版每方 16 子，走法与中国象棋完全相同——车、马、相、仕、帅、炮、兵；山海城版每方 18 子，新增「火」与「旗」。</li>
+          <li><b>顺序</b>：三方按固定顺序轮流走棋，开局确定，全程不变。</li>
+          <li><b>胜负</b>：将死淘汰制。一方的帅被将死即出局，棋子变色易帜、被收编；最后存活的一方为冠军。被将军时不只能自救，第三方也可以替你解围。</li>
+          <li><b>山海城版新规则</b>：照面击杀、送将禁着、60 回合无吃子判和。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3><span class="dot"></span>人机对战</h3>
+        <p>和电脑下，三档难度。主页人机局不计积分，放心试招。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>在线匹配</h3>
+        <p>随机匹配三位棋手，按名次计积分：冠军 +2、亚军 +1、季军 −1。匹配不足时电脑补位，掉线可重连。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>好友建房</h3>
+        <p>把房间卡片分享到微信群，好友点开即入座。好友局不计积分，输赢不伤和气。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>排行榜</h3>
+        <p>每种玩法各有一张全服积分榜，还有好友榜；另有从「步卒」到「鼎主」的军衔称号。</p>
+      </div>
+
+      <div class="card wide">
+        <h3><span class="dot"></span>四种卡片</h3>
+        <p>对局里有四样小道具：<b>提示卡</b>让 AI 替你标一步好棋；<b>悔棋卡</b>在人机局撤回上一手；<b>语言卡</b>在联机局喊一句快捷语；<b>道具卡</b>往对手那边丢花或丢番茄。卡片靠看一段广告获得，每天签到还领金币。</p>
+      </div>
+
+      <div class="card">
+        <h3><span class="dot"></span>蜗角棋</h3>
+        <p>两人对弈，名字取自《庄子》「蜗牛角上争何事」。红黑各 18 子，多数棋子与中国象棋同名同走法，新鲜的是斜行的兵种「楯」、盘心不能停的「坎」、两王不得照面。带逐子聚光灯教学。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>暗棋</h3>
+        <p>也就是翻翻棋：4×8 半盘、32 子全部扣着，先手第一手必须翻子，翻到哪色就执哪色。等级吃子、大吃小，小卒也有翻盘的机会。人机、在线都能下。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>一统棋</h3>
+        <p>清代的满洲棋。一统方 11 子对守方 16 子，靠一面车、马、炮三用的「旗」以寡敌众，守者稍不慎便满盘皆输。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>五虎棋</h3>
+        <p>红方 10 子对黑方 16 子，红方每回合走两步（同一子连走或两子各走一步）作为补偿，先吃掉对方的将即胜。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>三国演弈</h3>
+        <p>挟天子以令诸侯的魏蜀吴三国外交棋：可结盟、可废帝，被将时插队应将。「血战到底」打到只剩一方，「速战速决」首灭国后数存活子定胜负，两种下法各有排行榜；好友房六位码入座。</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot"></span>更多玩法</h3>
+        <p>敬请期待。</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 截图 -->
+  <section class="section">
+    <div class="section-label">截 图</div>
+    <h2>棋类大厅</h2>
+    <div class="gallery">
+      <figure><img src="assets/shot-lobby.jpg" alt="棋类大厅：七种玩法入口" width="1200" height="554"><figcaption>棋类大厅</figcaption></figure>
+      <figure><img src="assets/shot-sanguo.jpg" alt="三国演弈玩法页：血战到底与速战速决" width="1200" height="554"><figcaption>三国演弈 · 两种下法</figcaption></figure>
+      <figure><img src="assets/shot-wojiao.jpg" alt="蜗角棋对局" width="1200" height="554"><figcaption>蜗角棋</figcaption></figure>
+      <figure><img src="assets/shot-wuhu.jpg" alt="五虎棋对局" width="1200" height="554"><figcaption>五虎棋</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 贡献排行榜 -->
+  <section class="section" id="contributors">
+    <div class="section-label">贡 献</div>
+    <h2>贡献排行榜</h2>
+    <p class="lead">感谢每一位让三友棋更好的人。</p>
+    <div class="rank" id="rank-list"></div>
+    <noscript><p class="rank-empty">开启 JavaScript 后可查看榜单。</p></noscript>
+  </section>
+
+  <!-- 咖啡 -->
+  <section class="section coffee" id="coffee">
+    <div class="section-label">一 杯 咖 啡</div>
+    <h2>请开发者喝杯咖啡</h2>
+    <p>三友棋是免费的，没有内购。如果它给你带来了乐趣，可以请开发者喝杯咖啡——纯属自愿，没有对价，不影响游戏。</p>
+    <div class="coffee-codes">
+      <!-- TODO: 换成真实图片后改这两处 src -->
+      <figure><img src="assets/coffee-wechat.svg" alt="微信收款码" width="180" height="180"><figcaption>微信</figcaption></figure>
+      <figure><img src="assets/coffee-alipay.svg" alt="支付宝收款码" width="180" height="180"><figcaption>支付宝</figcaption></figure>
+    </div>
+    <p class="fine">请在微信 / 支付宝 App 内扫码。本站不收集任何个人信息，不使用 cookie。</p>
+  </section>
+
+</div>
+
+<footer>
+  <a href="#play">玩法</a> · <a href="#contributors">贡献排行榜</a> · <a href="#coffee">请开发者喝杯咖啡</a><br>
+  本站为静态页面，不收集个人信息、不使用 cookie。<br>
+  <!-- TODO: 版权主体待董事长确认（备案主体 = 重庆轩蕊信息技术有限公司） -->
+  © 2026 重庆轩蕊信息技术有限公司
+</footer>
+
+<script src="assets/supporters.js"></script>
+</body>
+</html>

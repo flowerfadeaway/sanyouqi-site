@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#ffffff"/>
+  <rect x="12" y="12" width="336" height="336" fill="none" stroke="#e6dcc9" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="180" y="150" text-anchor="middle" font-family="PingFang SC, Helvetica, sans-serif" font-size="30" fill="#b5382b" font-weight="700">微信赞赏码</text>
+  <text x="180" y="200" text-anchor="middle" font-family="PingFang SC, Helvetica, sans-serif" font-size="20" fill="#8c8275">待替换为真实图片</text>
+  <text x="180" y="230" text-anchor="middle" font-family="PingFang SC, Helvetica, sans-serif" font-size="14" fill="#b0a595">assets/coffee-wechat.svg</text>
+</svg>
