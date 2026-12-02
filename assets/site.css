@@ -73,6 +73,8 @@ a { color: inherit; }
 .card h3 .dot { width: 8px; height: 8px; border-radius: 99px; background: #b5382b; flex: none; }
 .card p { font-size: 14.5px; color: #4a433b; margin-top: 8px; }
 .card ul { margin: 8px 0 0 18px; font-size: 14.5px; color: #4a433b; }
+.card ul ul { margin: 6px 0 0 16px; }
+.card ul ul li { margin-top: 4px; }
 .card.wide { grid-column: 1 / -1; }
 
 /* 步骤 */
