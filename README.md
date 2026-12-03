@@ -29,6 +29,19 @@ gh repo create sanyouqi-site --public --source=. --push
 ```
 建好后仓库 Settings → Pages → Source 选 `main` / `(root)`,几分钟后访问
 `https://flowerfadeaway.github.io/sanyouqi-site/`。
+2026-12-03 已上线,Fastly 法兰克福边缘节点回源,本机实测首页 0.6~2.2s、`hero.jpg` 3.4~6.9s。
+
+## 备选:微信云开发静态托管(2026-12-03 已部署一份,供对比)
+
+- 入口只有一条:微信开发者工具 → 云开发控制台 → 静态网站托管 → 文件管理 → 上传文件夹。
+  CloudBase CLI(`tcb`)登录的是腾讯云账号,看不到这个微信环境(`Env not exist in your account`),`cli cloud` 也没有 hosting 子命令。
+- **上传文件夹会把文件夹本身传成一级目录**:现在的地址带 `/sanyouqi-site-deploy/` 前缀。
+  正式启用时要么进到文件夹里全选内容上传(落在根 `/`),要么就用这个带前缀的地址。
+- 默认域名 `cloud1-d9gj5ldcgb87eab52-1467450845.tcloudbaseapp.com`(免备案、境内 CDN,腾讯口径「以测试为主」);
+  本机实测首页 0.37~0.6s、`hero.jpg` 0.42~0.55s,比 GitHub Pages 快约 8~10 倍。
+  绑自己的(已备案)域名在 网站配置 → 自定义域名 里加。
+- 部署前先做一份干净拷贝(去掉 `.git`、`README.md`、`.nojekyll`、`.DS_Store`),上传拷贝而不是仓库目录。
+- 两边只能二选一作为正式地址,选完把 `index.html` 里的 `og:image` 改成绝对 URL。
 
 ## 绑自己的域名(域名到手后)
 
