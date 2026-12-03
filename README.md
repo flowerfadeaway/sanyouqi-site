@@ -39,7 +39,10 @@ gh repo create sanyouqi-site --public --source=. --push
   正式启用时要么进到文件夹里全选内容上传(落在根 `/`),要么就用这个带前缀的地址。
 - 默认域名 `cloud1-d9gj5ldcgb87eab52-1467450845.tcloudbaseapp.com`(免备案、境内 CDN,腾讯口径「以测试为主」);
   本机实测首页 0.37~0.6s、`hero.jpg` 0.42~0.55s,比 GitHub Pages 快约 8~10 倍。
-  绑自己的(已备案)域名在 网站配置 → 自定义域名 里加。
+  **但浏览器直接打开会先出「页面访问提示」中间页**(点「确定访问」有 3 秒倒计时,之后靠 cookie `cloudbase_confirm_domain_access` 8 小时内不再弹),
+  官方文档明说**没有任何开关能去掉,唯一途径是绑已 ICP 备案的自定义域名**(docs.cloudbase.net/service/alias)。
+  要给真实用户用就得走:买新域名 → 腾讯云 ICP 备案(公司主体)→ 网站配置 → 自定义域名(CNAME + SSL 证书)。
+  注意 betterperson.cn 是锁钥相宜的备案域名,不得挪用。
 - 部署前先做一份干净拷贝(去掉 `.git`、`README.md`、`.nojekyll`、`.DS_Store`),上传拷贝而不是仓库目录。
 - 两边只能二选一作为正式地址,选完把 `index.html` 里的 `og:image` 改成绝对 URL。
 
