@@ -1,6 +1,7 @@
 # sanyouqi-site · 三友棋官网
 
-三友棋(微信小游戏)对外官网:纯静态、无构建、无统计、无 cookie。GitHub Pages 托管。
+三友棋(微信小游戏)对外官网:纯静态、无构建、无统计、无 cookie。
+GitHub Pages 托管(2026-12-03 董事长选定,正式地址 `https://flowerfadeaway.github.io/sanyouqi-site/`)。
 配套方案:`xuanrui-gongsi/docs/鼎棋官网与网站备案方案.md`(托管/备案)、`鼎棋官网收款码方案.md`(打赏码约束)。
 
 ## 结构
@@ -31,7 +32,9 @@ gh repo create sanyouqi-site --public --source=. --push
 `https://flowerfadeaway.github.io/sanyouqi-site/`。
 2026-12-03 已上线,Fastly 法兰克福边缘节点回源,本机实测首页 0.6~2.2s、`hero.jpg` 3.4~6.9s。
 
-## 备选:微信云开发静态托管(2026-12-03 已部署一份,供对比)
+## 备选(未采用):微信云开发静态托管
+
+2026-12-03 两边各部署一份对比后,董事长选了 GitHub Pages;云开发那份只是测试残留,下面的记录留作以后需要时的参考。
 
 - 入口只有一条:微信开发者工具 → 云开发控制台 → 静态网站托管 → 文件管理 → 上传文件夹。
   CloudBase CLI(`tcb`)登录的是腾讯云账号,看不到这个微信环境(`Env not exist in your account`),`cli cloud` 也没有 hosting 子命令。
@@ -44,7 +47,7 @@ gh repo create sanyouqi-site --public --source=. --push
   要给真实用户用就得走:买新域名 → 腾讯云 ICP 备案(公司主体)→ 网站配置 → 自定义域名(CNAME + SSL 证书)。
   注意 betterperson.cn 是锁钥相宜的备案域名,不得挪用。
 - 部署前先做一份干净拷贝(去掉 `.git`、`README.md`、`.nojekyll`、`.DS_Store`),上传拷贝而不是仓库目录。
-- 两边只能二选一作为正式地址,选完把 `index.html` 里的 `og:image` 改成绝对 URL。
+- 正式地址是 GitHub Pages,`index.html` 的 `og:image` / `og:url` 已写成 GitHub 绝对 URL;若将来换域名,记得同步改这两行。
 
 ## 绑自己的域名(域名到手后)
 
