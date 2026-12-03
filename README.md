@@ -9,7 +9,7 @@
 - `assets/site.css` 样式(纸色底 + 墨 + 朱砂,手机优先)
 - `assets/supporters.js` **贡献排行榜数据**(董事长手填,见文件头注释) + 渲染
 - `assets/coffee-*.svg` 赞赏码/收款码**占位图**,拿到真实图片后替换并改 `index.html` 里两处 `src`
-- `assets/board-classic.jpg` 无山海城版棋盘(裁自分享图 share_invite) / `board-shanhai.jpg` 山海城版棋盘(真机截图 p3_03_entry 裁切)
+- `assets/board-classic.jpg` 无山海城版棋盘(游戏源码真渲 harness 截的开局图,2026-12-03;分享图 share_invite 上的棋盘是老版,不能用) / `board-shanhai.jpg` 山海城版棋盘(真机截图 p3_03_entry 裁切)
 - `assets/` 其余为游戏图标/棋盘/截图(来自 dingqi 仓)
 - `.nojekyll` 关闭 GitHub 默认 Jekyll 处理
 - `CNAME` 自定义域名时再加(见下)
