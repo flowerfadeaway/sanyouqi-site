@@ -9,7 +9,7 @@ GitHub Pages 托管(2026-12-03 董事长选定,正式地址 `https://flowerfadea
 - `index.html` 单页:首屏(定位=象棋变种合集) → 玩法(六款变种各一张卡,三友棋卡配两版本棋盘图) → 怎么玩(人机/匹配/好友房/排行) → 截图 → 贡献排行榜 → 请开发者喝咖啡 → 页脚
 - `assets/site.css` 样式(纸色底 + 墨 + 朱砂,手机优先)
 - `assets/supporters.js` **贡献排行榜数据**(董事长手填,见文件头注释) + 渲染
-- `assets/coffee-*.svg` 赞赏码/收款码**占位图**,拿到真实图片后替换并改 `index.html` 里两处 `src`
+- `assets/coffee-wechat.png` / `coffee-alipay.png` **个人收款码**(2026-12-04 上线;从官方海报裁的:去掉「推荐使用…」大字和底部 logo,留品牌色底 + 白卡 + 二维码 + 打码昵称,540×540)。原图是董事长的个人文件,不进仓;换商户码时替换这两张并改 `index.html` 两处 `src`
 - `assets/board-classic.jpg` 无山海城版棋盘(游戏源码真渲 harness 截的开局图,2026-12-03;分享图 share_invite 上的棋盘是老版,不能用) / `board-shanhai.jpg` 山海城版棋盘(真机截图 p3_03_entry 裁切)
 - `assets/hero.jpg` 首屏主视觉(同一 harness 截的「红方选中炮」开局帧,1511×1210,2026-12-03;替换了老版棋盘的海报图)
 - `assets/` 其余为游戏图标/棋盘/截图(来自 dingqi 仓)
@@ -62,7 +62,7 @@ gh repo create sanyouqi-site --public --source=. --push
 ## 维护
 
 - **贡献排行榜**:只改 `assets/supporters.js` 的 `window.SUPPORTERS` 数组。**上线前删掉所有 `seed: true` 的示例条目。**
-- **喝咖啡码**:替换 `assets/coffee-wechat.*` / `coffee-alipay.*`,同步改 `index.html` 中两处 `src`。
+- **喝咖啡码**:替换 `assets/coffee-wechat.png` / `coffee-alipay.png`(保持正方形,建议 540×540),同步改 `index.html` 中两处 `src`;换完用手机实际扫一次。
 - **文案红线**(上线前跑):
   ```
   grep -nE "打赏|捐款|赞助|支持|充值|会员|回馈|解锁" index.html assets/supporters.js
