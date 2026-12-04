@@ -13,9 +13,9 @@ window.SUPPORTERS = [
   { name: "楚河汉友", amount: 66, seed: true },
   { name: "山河棋客", amount: 20, seed: true },
   { name: "木子李", amount: 6.6, seed: true },
-  { name: "江崽爱睡觉💤", type: "反馈", note: "希望玩三国演弈棋" },
   { name: "阿杰", type: "反馈", note: "报了 3 个走法问题", seed: true },
   { name: "观棋不语", type: "测试", seed: true },
+  { name: "江崽爱睡觉💤", type: "反馈", note: "希望玩三国演弈棋" },
 ];
 
 // 渲染 —— 不用改
