@@ -8,12 +8,13 @@
 //   note    一句话,选填,显示在昵称下方
 //   avatar  头像图片路径,选填,默认用昵称首字
 //   seed    true = 示例/模拟数据。**上线前务必删掉所有 seed 条目或改成真实数据**
-// （下面 5 条是 2026-12-03 按董事长要求填的模拟数据，只看来效果；上线前全部换掉）
+// （2026-12-04 起有真实条目：江崽爱睡觉💤。其余 5 条是 2026-12-03 按董事长要求填的模拟数据，上线前全部换掉）
 window.SUPPORTERS = [
   { name: "楚河汉友", amount: 66, seed: true },
   { name: "山河棋客", amount: 20, seed: true },
-  { name: "阿杰", type: "反馈", note: "报了 3 个走法问题", seed: true },
   { name: "木子李", amount: 6.6, seed: true },
+  { name: "江崽爱睡觉💤", type: "反馈", note: "希望玩三国演弈棋" },
+  { name: "阿杰", type: "反馈", note: "报了 3 个走法问题", seed: true },
   { name: "观棋不语", type: "测试", seed: true },
 ];
 
