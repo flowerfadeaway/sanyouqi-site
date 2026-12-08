@@ -163,10 +163,28 @@
 
 <footer>
   <a href="#play">玩法</a> · <a href="sanguo-rules.html">三国演弈规则</a> · <a href="#contributors">贡献排行榜</a> · <a href="#coffee">请开发者喝杯咖啡</a><br>
-  本站为静态页面，不收集个人信息、不使用 cookie。<br>
+  本站为静态页面，不收集个人信息、不使用 cookie，仅做匿名访问计数（随机号，无追踪）。<br>
   © 2026 重庆轩蕊信息技术有限公司
 </footer>
 
 <script src="assets/supporters.js"></script>
+<!-- 访问统计（匿名）：随机访客号存 localStorage，非 cookie、无个人信息；计数仅开发者本人查看 -->
+<script>
+(function () {
+  try {
+    var vid = localStorage.getItem('sq_vid');
+    if (!vid || !/^[a-z0-9]{8,64}$/i.test(vid)) {
+      vid = Math.random().toString(36).slice(2, 12) + Date.now().toString(36);
+      localStorage.setItem('sq_vid', vid);
+    }
+    fetch('https://cloud1-d9gj5ldcgb87eab52.service.tcloudbase.com/webhit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ page: 'index', vid: vid }),
+      keepalive: true
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
