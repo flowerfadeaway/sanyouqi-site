@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>三国演弈棋 · 完整图文规则详解（含 1.5.10 新规）— 三友棋</title>
+<meta name="description" content="三友棋微信小游戏《三国演弈》完整图文规则详解：棋盘布阵、棋子走法、跳点结盟与马踏废帝、白衣渡江（魏蜀照面判吴胜）、三大特殊解将、收编与困毙去向、血战到底与速战速决，附 11 幅实盘高清图解。">
+<meta property="og:title" content="三国演弈棋 · 完整图文规则详解（含 1.5.10 新规）">
+<meta property="og:description" content="魏蜀吴三方攻伐、汉军中立待主、白衣渡江、三大特殊解将——11 幅实盘高清图解，一次看懂三国演弈全部规则。">
+<meta property="og:image" content="https://flowerfadeaway.github.io/sanyouqi-site/assets/sanguo/01-board-setup.jpg">
+<meta property="og:url" content="https://flowerfadeaway.github.io/sanyouqi-site/sanguo-rules.html">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.wrap-rules { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+/* 页头导览 */
+.rule-hero { padding: 26px 0 8px; }
+.breadcrumb { font-size: 13px; color: #6f665b; margin-bottom: 12px; }
+.breadcrumb a { text-decoration: none; color: #b5382b; font-weight: 600; }
+.breadcrumb a:hover { text-decoration: underline; }
+.rule-hero h1 { font-size: 30px; font-weight: 800; letter-spacing: 2px; line-height: 1.3; }
+.rule-hero .meta {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; font-size: 12.5px; color: #6f665b;
+}
+.rule-hero .meta span { background: #efe7d6; border-radius: 99px; padding: 4px 12px; }
+.rule-hero .meta .ver { background: #b5382b; color: #fff; font-weight: 700; }
+.rule-hero .intro { margin-top: 14px; font-size: 15px; color: #4a433b; }
+
+/* 徽章 */
+.tag {
+  display: inline-block; font-size: 11.5px; font-weight: 700; line-height: 1;
+  padding: 4px 8px; border-radius: 6px; vertical-align: middle; margin-right: 6px;
+}
+.tag-new { background: #b5382b; color: #fff; }
+.tag-upd { background: #b86b00; color: #fff; }
+.tag-opt { background: #1e8449; color: #fff; }
+
+/* 目录胶囊 */
+.toc {
+  margin-top: 22px; background: #fffdf8; border: 1px solid #e6dcc9;
+  border-radius: 16px; padding: 16px 18px;
+}
+.toc-title { font-size: 13px; font-weight: 700; letter-spacing: 3px; color: #6f665b; margin-bottom: 10px; }
+.toc-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc-links a {
+  text-decoration: none; font-size: 13.5px; color: #3b342d;
+  background: #f5eee0; border: 1px solid #e6dcc9; border-radius: 99px;
+  padding: 5px 13px; transition: background .15s, border-color .15s, color .15s;
+}
+.toc-links a:hover { background: #b5382b; border-color: #b5382b; color: #fff; }
+.toc-links a.hot { background: #fdf0ed; border-color: #e6b8b2; color: #9c2b20; font-weight: 600; }
+.toc-links a.hot:hover { background: #b5382b; border-color: #b5382b; color: #fff; }
+
+/* 1.5.10 更新一览 */
+.changelog {
+  margin-top: 22px; background: #fffdf8; border: 1.5px solid #ddb8ae;
+  border-radius: 18px; padding: 20px 22px;
+  box-shadow: 0 10px 30px rgba(181, 56, 43, .08);
+}
+.changelog-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.changelog h2 { font-size: 20px; font-weight: 800; color: #9c2b20; margin: 0; }
+.changelog .sub { font-size: 13px; color: #6f665b; }
+.changelog-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.changelog-list li {
+  background: #faf5ec; border: 1px solid #ebe1ce; border-radius: 12px;
+  padding: 11px 14px; font-size: 14.5px; color: #3b342d;
+}
+.changelog-list li a { color: #b5382b; font-weight: 600; text-decoration: none; margin-left: 4px; }
+.changelog-list li a:hover { text-decoration: underline; }
+
+/* 章节主体 */
+.chapter { padding-top: 42px; }
+.chapter-head {
+  display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+  border-bottom: 2px solid #e6dcc9; padding-bottom: 10px; margin-bottom: 18px;
+}
+.chapter-no {
+  font-size: 13px; font-weight: 800; letter-spacing: 2px; color: #b5382b;
+  background: #f5e5e2; padding: 3px 10px; border-radius: 99px;
+}
+.chapter h2 { font-size: 23px; font-weight: 800; letter-spacing: 1px; margin: 0; }
+.chapter h3 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; color: #26211c; }
+.chapter p { font-size: 15px; color: #3b342d; margin: 8px 0; }
+.chapter ul, .chapter ol { margin: 8px 0 12px 22px; font-size: 15px; color: #3b342d; }
+.chapter li { margin-top: 6px; }
+
+/* 卡片网格 */
+.rule-grid { display: grid; gap: 14px; margin: 14px 0; }
+@media (min-width: 680px) { .rule-grid { grid-template-columns: 1fr 1fr; } }
+.rule-box {
+  background: #fffdf8; border: 1px solid #e6dcc9; border-radius: 16px;
+  padding: 16px 18px;
+}
+.rule-box h4 { font-size: 16px; font-weight: 700; margin: 0 0 8px; display: flex; align-items: center; gap: 6px; }
+.rule-box p, .rule-box ul { font-size: 14.5px; color: #4a433b; }
+
+/* 提示框 / 例子框 */
+.callout {
+  background: #fffdf8; border: 1px solid #e6dcc9; border-left: 4px solid #b5382b;
+  border-radius: 12px; padding: 14px 16px; margin: 14px 0; font-size: 14.5px; color: #3b342d;
+}
+.callout.green { border-left-color: #1e8449; background: #f8fcf9; }
+.callout.amber { border-left-color: #b86b00; background: #fdfaf2; }
+.callout b.label { color: #9c2b20; }
+.callout.green b.label { color: #166638; }
+.callout.amber b.label { color: #8c5200; }
+
+/* 表格 */
+.table-wrap { overflow-x: auto; margin: 14px 0; border-radius: 14px; border: 1px solid #e6dcc9; background: #fffdf8; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid #efe7d6; vertical-align: top; }
+th { background: #f5eee0; font-weight: 700; color: #26211c; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+.camp-dot {
+  display: inline-block; width: 10px; height: 10px; border-radius: 99px;
+  margin-right: 6px; vertical-align: middle;
+}
+.nowrap { white-space: nowrap; }
+
+/* 配图卡片 */
+.fig {
+  margin: 18px 0 20px; background: #fffdf8; border: 1px solid #e6dcc9;
+  border-radius: 16px; overflow: hidden;
+  box-shadow: 0 10px 28px rgba(60, 30, 10, .09);
+}
+.fig img {
+  width: 100%; height: auto; cursor: zoom-in;
+  transition: opacity .15s;
+}
+.fig img:hover { opacity: .96; }
+.fig figcaption {
+  font-size: 13.5px; color: #5c5349; padding: 11px 16px;
+  border-top: 1px solid #efe7d6; background: #faf5ec;
+  display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.fig .zoom-tip { font-size: 12px; color: #8c8275; white-space: nowrap; }
+
+/* FAQ */
+.faq { display: grid; gap: 12px; margin-top: 14px; }
+.faq details {
+  background: #fffdf8; border: 1px solid #e6dcc9; border-radius: 14px;
+  padding: 14px 18px;
+}
+.faq summary {
+  font-size: 15.5px; font-weight: 700; cursor: pointer; list-style: none;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "＋"; color: #b5382b; font-weight: 800; flex: none; }
+.faq details[open] summary::after { content: "－"; }
+.faq details p { margin-top: 10px; font-size: 14.5px; color: #4a433b; }
+
+/* 图片点击放大灯箱 */
+.lightbox {
+  position: fixed; inset: 0; z-index: 9999; background: rgba(24, 20, 16, .88);
+  display: none; flex-direction: column; align-items: center; justify-content: center;
+  padding: 18px; cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 96vw; max-height: 84vh; border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5); background: #fffdf8;
+}
+.lightbox .lb-cap {
+  color: #f3ece0; font-size: 14px; margin-top: 12px; text-align: center; max-width: 820px;
+}
+.lightbox .lb-close {
+  position: fixed; top: 16px; right: 20px; background: rgba(255,255,255,.16);
+  color: #fff; border: 0; border-radius: 99px; width: 38px; height: 38px;
+  font-size: 20px; cursor: pointer; line-height: 38px; text-align: center;
+}
+
+/* 底部返回 */
+.back-bar {
+  margin-top: 44px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+}
+.back-bar .btn { display: inline-block; padding: 12px 24px; margin-top: 0; font-size: 15px; }
+
+@media (max-width: 600px) {
+  .rule-hero h1 { font-size: 21px; letter-spacing: .5px; }
+  .chapter h2 { font-size: 20px; }
+  .changelog { padding: 16px; }
+  .fig figcaption { padding: 10px 12px; font-size: 13px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap-rules">
+
+  <div class="top">
+    <a class="brand" href="index.html" style="text-decoration:none">三友棋</a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="#changelog">1.5.10 新规</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+
+  <!-- 页头 -->
+  <header class="rule-hero">
+    <div class="breadcrumb"><a href="index.html">← 返回三友棋官网首页</a> / 规则说明书</div>
+    <h1>三国演弈棋 · 完整图文规则详解</h1>
+    <div class="meta">
+      <span class="ver">同步至 1.5.10 版本</span>
+      <span>11 幅实盘高清图解</span>
+      <span>魏 · 蜀 · 吴 三方对弈 ＋ 中立汉室</span>
+      <span>点击任意棋盘图可放大查看</span>
+    </div>
+    <p class="intro">本页对照《三友棋》微信小游戏 <strong>1.5.10 版本</strong>实际对局引擎编写，涵盖全部原有基础规则与最新对齐官方口径的规则更新。所有棋盘配图均由真实游戏引擎直接渲染，方便您在手机或电脑上随时查阅。</p>
+  </header>
+
+  <!-- 快速目录 -->
+  <nav class="toc" aria-label="规则章节目录">
+    <div class="toc-title">快速导航</div>
+    <div class="toc-links">
+      <a class="hot" href="#changelog">1.5.10 更新一览</a>
+      <a href="#sec-1">一、棋盘与开局</a>
+      <a href="#sec-2">二、走棋次序与插队</a>
+      <a href="#sec-3">三、棋子特色走法</a>
+      <a href="#sec-4">四、结盟、废帝与汉军</a>
+      <a class="hot" href="#sec-5">五、白衣渡江（新）</a>
+      <a class="hot" href="#sec-6">六、三大特殊解将（新）</a>
+      <a href="#sec-7">七、灭国、收编与困毙</a>
+      <a href="#sec-8">八、血战与速战计分</a>
+      <a href="#sec-9">九、在线对战规则</a>
+      <a href="#faq">十、常见疑问速查</a>
+    </div>
+  </nav>
+
+  <!-- 1.5.10 规则更新一览 -->
+  <section class="changelog" id="changelog">
+    <div class="changelog-head">
+      <h2>1.5.10 版本 · 三国演弈规则更新一览</h2>
+      <span class="sub">全面对齐官方核心规则，修复边角死局</span>
+    </div>
+    <ul class="changelog-list">
+      <li><span class="tag tag-new">新增</span><strong>白衣渡江（魏蜀照面判吴胜）</strong>：三家俱在时，魏帅与蜀帅同线无子阻隔即判<strong>吴国第 1 名独赢（+2）</strong>，魏蜀并列第 3 名（各 −1，无第 2 名）。不仅吴走子促成有效，<strong>魏蜀已结盟时自走照面也放行判吴胜</strong>（未结盟自走仍是禁着）。<a href="#sec-5">看图解 →</a></li>
+      <li><span class="tag tag-new">新增</span><strong>三大特殊解将</strong>：新增<strong>照面解将</strong>（吴被将时促成照面直胜）、<strong>结盟解将</strong>（跳点结盟后不再被将算解将；若反被新归第三方的汉车将军则照走并立即应将）、以及两家同时被将时的<strong>杀将解将</strong>（先应将方可吃掉另一家正被将的帅，吃子落将位、收编后判解将）。<a href="#sec-6">看图解 →</a></li>
+      <li><span class="tag tag-upd">调整</span><strong>汉帝永不动、无飞将，且速战不计入子数</strong>：先结盟则汉帝永留盘上当阻挡或炮架（不可再被吃）；先被马踏则离场。速战速决维持等子计数（每子算 1），且<strong>汉帝不算任何一方子数</strong>。<a href="#sec-4">汉帝图解 →</a> <a href="#sec-8">速战图解 →</a></li>
+      <li><span class="tag tag-upd">调整</span><strong>将死收编改按「单独将死优先」</strong>：多人合力或闪将将死时，能用自己兵力单独将死对方的一方优先获得收编权（不再只认最后走棋方）。<a href="#sec-7">看图解 →</a></li>
+      <li><span class="tag tag-upd">调整</span><strong>困毙残兵与汉军去向分情况</strong>：无盟时困毙直接移出棋盘；有盟时盟友困毙残兵归非同盟第三方；带汉军的第三方（含废帝者）困毙，其残兵连同<strong>汉军三车一炮一并移出棋盘</strong>（汉帝留盘）。<a href="#sec-7">看图解 →</a></li>
+      <li><span class="tag tag-upd">调整</span><strong>收编兵按新主人方向行走</strong>：收编来的兵/卒前进方向与本国国界改按当前新主人计算（士不出原九宫、相不出原国界保持不变）。<a href="#sec-3">看图解 →</a></li>
+      <li><span class="tag tag-upd">调整</span><strong>剩两家后结盟点自动失效</strong>：任一方已出局后，马跳另一国结盟点只算普通一步、不触发结盟（不消耗外交次数，废帝仍可用），彻底杜绝剩两家互不能吃的死局。<a href="#sec-4">看图解 →</a></li>
+      <li><span class="tag tag-opt">优化</span><strong>汉军随指挥方统一变色</strong>：无论是跳点结盟还是马踏废帝，激活后的汉军三车一炮均实时变为指挥方颜色，金黄色汉帝保持原色，辨识一目了然。<a href="#sec-4">看图解 →</a></li>
+    </ul>
+  </section>
+
+  <!-- 一、棋盘与开局 -->
+  <section class="chapter" id="sec-1">
+    <div class="chapter-head">
+      <span class="chapter-no">第一章</span>
+      <h2>棋盘、阵营与开局布阵</h2>
+    </div>
+    <p>三国演弈采用 <strong>17×17 十字形棋盘</strong>（四个角各切去 4×4 缺口），中央是 <strong>9×9 公共军事通道</strong>，上下左右四条臂膀分属魏、蜀、吴、汉四方，开局共 <strong>53 枚棋子</strong>。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>阵营</th><th>颜色与方位</th><th>开局兵力</th><th style="min-width:180px">说明</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nowrap"><span class="camp-dot" style="background:#3A3A3A"></span><strong>魏国</strong></td>
+            <td class="nowrap">黑色 · 上方</td>
+            <td>16 子（同中国象棋）</td>
+            <td>可参与玩家对弈；黑线为魏国国界</td>
+          </tr>
+          <tr>
+            <td class="nowrap"><span class="camp-dot" style="background:#B03A2E"></span><strong>蜀国</strong></td>
+            <td class="nowrap">红色 · 下方</td>
+            <td>16 子（同中国象棋）</td>
+            <td>可参与玩家对弈；红线为蜀国国界</td>
+          </tr>
+          <tr>
+            <td class="nowrap"><span class="camp-dot" style="background:#1E8449"></span><strong>吴国</strong></td>
+            <td class="nowrap">绿色 · 右侧</td>
+            <td>16 子（同中国象棋）</td>
+            <td>开局先手；绿线为吴国国界；拥有「白衣渡江」胜径</td>
+          </tr>
+          <tr>
+            <td class="nowrap"><span class="camp-dot" style="background:#D4A017"></span><strong>汉室</strong></td>
+            <td class="nowrap">金黄色 · 左侧</td>
+            <td>5 子（汉帝 ＋ 三车一炮）</td>
+            <td>开局中立休眠，待结盟或废帝后由对应一方指挥</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul>
+      <li><strong>国界线</strong>：魏（黑）、蜀（红）、吴（绿）三条彩色粗线是三国本国境域的边界，决定「相的活动范围」「炮首回合禁越境」和「兵越境后四向行走」。</li>
+      <li><strong>三枚结盟点</strong>：紧贴汉帝（左侧底线中点）外侧有三个带圆圈的国名点——上<strong>「蜀」</strong>、右<strong>「吴」</strong>、下<strong>「魏」</strong>，是发动外交结盟的唯一目标点。</li>
+    </ul>
+
+    <figure class="fig">
+      <img src="assets/sanguo/01-board-setup.jpg" alt="三国演弈棋十字标准开局 53 子与区域分布图" width="1120" height="1180">
+      <figcaption>
+        <span>图 1：标准开局布阵（53 子）、三国国界线、9×9 中央军事区与汉室三结盟点。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 二、行棋次序与插队 -->
+  <section class="chapter" id="sec-2">
+    <div class="chapter-head">
+      <span class="chapter-no">第二章</span>
+      <h2>行棋次序、将军插队与灭国后走序</h2>
+    </div>
+    <div class="rule-grid">
+      <div class="rule-box">
+        <h4>1. 常规逆时针轮转</h4>
+        <p>每局由<strong>吴国（绿）先行</strong>，之后按逆时针顺序循环：<strong>吴 → 魏 → 蜀 → 吴</strong>，每人每回合走一步。</p>
+      </div>
+      <div class="rule-box">
+        <h4>2. 被将先应将（插队规则）</h4>
+        <p>若一步棋只将军了一家，则<strong>打破原顺序</strong>，由被将军的一方立刻走棋解将；解将后，从<strong>刚应将方的下家</strong>继续逆时针轮转。</p>
+      </div>
+    </div>
+
+    <div class="callout amber">
+      <b class="label">具体例子（将军插队）：</b>
+      假设现在轮到<strong>蜀</strong>走，本来下一手该轮<strong>吴</strong>；但蜀走了一步棋直接将军了<strong>魏</strong>。此时<strong>魏立刻插队应将</strong>；魏解将后，按逆时针顺序「魏的下家是蜀」，于是下一手直接轮回<strong>蜀</strong>（相当于吴被跳过一轮）。<br>
+      <strong>若一步同时将军了两家</strong>：则不插队，保持原逆时针次序，由先轮到的被将方先应将，再轮后一家。
+    </div>
+
+    <ul>
+      <li><strong>灭国后走序</strong>：在血战到底模式下，每当有一方出局（将死或困毙），接下来的一手<strong>一律轮到场上剩下的另一家（非刚动手的一方）</strong>走，确保不会出现一方连走两步的情况。</li>
+    </ul>
+  </section>
+
+  <!-- 三、棋子走法 -->
+  <section class="chapter" id="sec-3">
+    <div class="chapter-head">
+      <span class="chapter-no">第三章</span>
+      <h2>棋子走法与本国境域</h2>
+    </div>
+    <p>各兵种的基础走法沿袭中国象棋，但有 <strong>5 处关键差异</strong>（尤其留意马、相、炮、兵及 1.5.10 收编兵新规）：</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>棋子</th><th>走法规则</th><th>与中国象棋的区别</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>帅</strong></td><td>在本国九宫内上下左右每次走 1 格。</td><td>魏帅与蜀帅不可照面（见<a href="#sec-5">第五章白衣渡江</a>）；吴帅无照面限制。</td></tr>
+          <tr><td><strong>士</strong></td><td>在本国九宫内沿斜线走 1 格。</td><td>相同（被收编后仍限在原九宫内）。</td></tr>
+          <tr><td><strong>车</strong></td><td>横竖直线任意格，无阻挡即可通行或吃子。</td><td>相同（可畅行十字全盘）。</td></tr>
+          <tr><td><strong>马</strong></td><td>走「日」字对角；<strong>唯一能触发结盟与废帝的棋子</strong>。</td><td><strong>无蹩马腿限制</strong>！但在十字棋盘四个 4×4 缺口边角处，必须能在盘内构成完整的 2×1「日」字矩形才能跳过去。</td></tr>
+          <tr><td><strong>相</strong></td><td>在本国国界线以内（含国界线）走「田」字。</td><td><strong>无塞相眼限制</strong>！相眼有子照样可以飞相（被收编后仍不出原国界）。</td></tr>
+          <tr><td><strong>炮</strong></td><td>不吃子走直线，吃子须隔恰好 1 枚棋子（炮架）。</td><td><strong>各国在开局第一回合走棋时，炮不可越过本国国界线</strong>（吃子也不行）；从第二回合起解除限制。</td></tr>
+          <tr><td><strong>兵 / 卒</strong></td><td>未过本国国界时可前进或横走 1 格，不可后退；<strong>越过本国国界线后可前后左右四向各走 1 格</strong>（后退最多退到本国国界线上，不再退回本国腹地）。</td><td><strong><span class="tag tag-upd">1.5.10</span> 收编兵按新主人方向走</strong>：收编来的兵/卒立即视为新主人本国兵，按新主人的前进方向和国界线判定能不能后退。</td></tr>
+          <tr><td><strong>汉帝</strong></td><td>位于左侧汉臂底线中点。</td><td><strong><span class="tag tag-upd">1.5.10</span> 任何时候都不能移动、无飞将</strong>；未结盟前只可被马踏（废帝），结盟后永留盘上当阻挡或炮架。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/02-piece-moves.jpg" alt="棋子特色走法与 1.5.10 收编兵新方向实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 2：左图展示炮首回合止于国界线、马无蹩腿与相不塞眼；右图展示 1.5.10 收编黑卒按新主人「魏方」方向判定进退与四向行走。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 四、外交机制 -->
+  <section class="chapter" id="sec-4">
+    <div class="chapter-head">
+      <span class="chapter-no">第四章</span>
+      <h2>外交机制：跳点结盟、马踏废帝与汉军</h2>
+    </div>
+    <p>「挟天子以令诸侯」是三国演弈的灵魂。<strong>整盘棋只有一次外交机会</strong>——无论是跳点结盟还是马踏废帝，只要任一方触发过一次，全盘便再无第二次外交机会，且<strong>只有「马」能触发</strong>（车炮兵可进汉区阻截，但踩点不生效）。</p>
+
+    <div class="rule-grid">
+      <div class="rule-box">
+        <h4>方式一：马跳结盟点（强制结盟）</h4>
+        <ul>
+          <li><strong>条件</strong>：三家俱在、外交未使用，用己方马跳到<strong>另一国</strong>的结盟点（跳自家点无效；若点上有敌子，吃子与结盟同手生效）。</li>
+          <li><strong>后果</strong>：无论对方愿不愿意，立即与该国结盟；<strong>汉军三车一炮立即激活并染成未结盟第三方的颜色</strong>，归第三方指挥。</li>
+          <li><strong>汉帝去向 <span class="tag tag-upd">1.5.10</span></strong>：汉帝保持金黄色永久留在盘上，<strong>永不移动、不可再被吃</strong>，可一直作为阻挡或炮架使用。</li>
+        </ul>
+      </div>
+      <div class="rule-box">
+        <h4>方式二：马踏汉帝（废帝 / 杀汉）</h4>
+        <ul>
+          <li><strong>条件</strong>：外交未使用，用己方马直接吃掉汉帝（哪怕场上已剩两家仍可废帝）。</li>
+          <li><strong>后果</strong>：汉帝离场；<strong>汉军三车一炮立即染成废帝方的颜色</strong>，归废帝者独得；若另两家均在场，则<strong>另两家自动结盟</strong>共同对抗废帝者。</li>
+          <li><strong>仅剩两家时废帝</strong>：不产生自动盟，废帝者照常独得汉军三车一炮。</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/03-diplomacy-alliance.jpg" alt="跳点结盟后汉军三车一炮染红归蜀，汉帝留盘当炮架实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 3：魏马跳「吴」点促成魏吴结盟 → 汉军三车一炮立即变红归蜀指挥，金黄汉帝永留盘上不可吃，红炮立刻可隔帝打吴车。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <figure class="fig">
+      <img src="assets/sanguo/04-diplomacy-depose.jpg" alt="马踏废帝与 1.5.10 剩两家结盟点自动失效对比图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 4：左为魏马踏汉帝后汉四子染黑归魏、蜀吴自动结盟；右为 1.5.10 新规——蜀已出局仅剩魏吴时，魏马跳「吴」点不结盟、不耗外交次数（仍可废帝）。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <h3>联盟的存续与解体</h3>
+    <ul>
+      <li><strong>互不侵犯</strong>：盟军之间不能互相吃子（含盟友的收编子和指挥的汉军），也不构成将军或困毙。</li>
+      <li><strong>不能主动背盟</strong>：一旦结盟不可单方面解除；只有当场上<strong>任意一方被灭</strong>（将死或困毙）时，同盟才随之解体，剩下的两家立刻转为敌对继续厮杀。</li>
+      <li><strong>允许提前埋伏</strong>：盟友可以提前把子架到对原盟友不利的位置，等第三方出局解盟瞬间立刻将军；盟友的走子也可以间接露出第三方将军你。</li>
+      <li><strong>汉军不随解盟消失</strong>：联盟解体后，只要原汉军指挥方还活着，汉军仍继续归其指挥；若指挥方被将死，汉军随其残兵一并移交收编者（困毙去向见<a href="#sec-7">第七章</a>）。</li>
+    </ul>
+  </section>
+
+  <!-- 五、白衣渡江 -->
+  <section class="chapter" id="sec-5">
+    <div class="chapter-head">
+      <span class="chapter-no">第五章 · 1.5.10 新增</span>
+      <h2>白衣渡江（魏蜀照面判吴胜）</h2>
+    </div>
+    <p>典出吕蒙白衣渡江偷袭荆州。在三国演弈中，<strong>魏帅（上）与蜀帅（下）在纵线上遥遥相对</strong>：只要<strong>三家俱在</strong>时，一步棋走完后魏帅与蜀帅处于同一纵列且中间没有任何棋子阻隔（两帅照面），对局立刻结束，<strong>判吴国直接获胜</strong>！</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>促成方与状态</th><th>是否允许走出？</th><th>走完后的判定</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>吴走子</strong>挪开中隔（无论是否结盟/废帝）</td>
+            <td><strong>允许</strong></td>
+            <td>立刻触发白衣渡江，<strong>吴国独赢</strong>（即便吴此刻正被将军也照胜）</td>
+          </tr>
+          <tr>
+            <td><strong>魏蜀已结盟</strong>时，魏或蜀自己挪开中隔或移帅照面</td>
+            <td><strong>允许（1.5.10 放行）</strong></td>
+            <td>立刻触发白衣渡江，<strong>吴国独赢</strong>——结盟后切记守住中线！</td>
+          </tr>
+          <tr>
+            <td><strong>魏蜀未结盟</strong>时，魏或蜀自己挪开中隔或移帅照面</td>
+            <td><strong>禁止（禁着）</strong></td>
+            <td>互为敌方等同送将，系统拦截不让走出</td>
+          </tr>
+          <tr>
+            <td>吴已出局、场上只剩魏蜀两家</td>
+            <td><strong>禁止（禁着）</strong></td>
+            <td>回归普通中国象棋「将帅不见面」禁着，无白衣渡江</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout green">
+      <b class="label">名次与积分规则（1.5.10 专属口径）：</b>
+      白衣渡江在<strong>血战到底</strong>与<strong>速战速决</strong>两种模式下完全通用，且判定<strong>优先于一切将军和将死</strong>（哪怕吴这一步同时将死了魏或蜀，也直接算白衣渡江吴胜）。名次记为：<strong>吴第 1 名独赢（+2 分，记胜），魏与蜀并列第 3 名（各 −1 分），本局没有第 2 名</strong>。
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/05-baoyi-wu.jpg" alt="白衣渡江（一）：吴马跳开中线促成魏蜀照面直接判吴胜实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 5：三家俱在时，中线吴马跳开让魏帅与蜀帅无隔照面 → 立刻判吴第 1 名独赢，魏蜀并列第 3 名。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <figure class="fig">
+      <img src="assets/sanguo/06-baoyi-ally.jpg" alt="白衣渡江（二）：魏蜀已结盟时魏马跳开自走照面也放行判吴胜实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 6：魏蜀已结盟时，魏方自己拆掉中隔造成两帅照面不再拦截，直接判吴胜（未结盟自走仍是禁着）。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 六、三大特殊解将 -->
+  <section class="chapter" id="sec-6">
+    <div class="chapter-head">
+      <span class="chapter-no">第六章 · 1.5.10 新增</span>
+      <h2>将军、应将与三大特殊解将</h2>
+    </div>
+    <p>常规情况下，被将军方必须通过「躲帅、垫子、吃掉将军子」解除将军，且不能走出让自己暴露在敌方将军下的「送将」着法。在此之上，1.5.10 全面实现了官方三国演弈的<strong>三大特殊解将</strong>：</p>
+
+    <div class="rule-grid">
+      <div class="rule-box">
+        <h4><span class="tag tag-new">1</span> 照面解将（吴专享）</h4>
+        <p>当吴国正被将军时，不必管自家吴帅，只要吴走出一步棋能促成<strong>魏帅与蜀帅照面</strong>，该步直接放行并立刻判吴国白衣渡江获胜。</p>
+      </div>
+      <div class="rule-box">
+        <h4><span class="tag tag-new">2</span> 结盟解将（＋汉军反将应将）</h4>
+        <p>当己方正被 A 国将军时，若用马跳到 A 国结盟点，结盟生效后 A 国变为盟军不再将军己方，则算<strong>合法解将</strong>！</p>
+        <p style="margin-top:6px;font-size:13.5px;color:#6f665b">特殊补充：若吴跳点结盟后，恰好被新归第三方的汉车在同一横线反将吴帅，系统允许走出该步，随后由吴立即应将。</p>
+      </div>
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/07-escape-baoyi-ally.jpg" alt="两大特殊解将：照面解将与结盟解将实盘对比图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 7：左为吴被魏车将军时直接移开中线马促成魏蜀照面直胜；右为吴被魏车将军时跳「魏」结盟点化敌为友成功解将。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <h3><span class="tag tag-new">3</span> 双被将时的「杀将解将」（吃子落将位）</h3>
+    <p>当一步棋同时将军了两家（<strong>两家同时被将</strong>）时，按次序<strong>先应将的那一方</strong>可以不躲、不垫、不吃将军子，而是<strong>直接吃掉另一家正处于被将军状态的帅</strong>！</p>
+    <ul>
+      <li><strong>只限双被将时</strong>：只能吃此刻同样处于被将军状态、还没轮到它应将的那家敌帅；平时只有一家被将时，别家帅不可直接吃，仍须靠将死。</li>
+      <li><strong>盟军帅禁吃</strong>：即便盟友的帅也正被第三方将军，盟军之间互不吃子，不能吃盟友的帅（汉帝也不在列）。</li>
+      <li><strong>吃将子落到将位</strong>：与普通吃子相同，吃帅的棋子直接落到被吃帅的格子上，被吃方立即出局，其残兵（及指挥的汉军）归吃将方收编。</li>
+      <li><strong>须确实解己将</strong>：按「吃子落位 ＋ 完成收编」后的盘面检验——若己方帅仍被第三方将军，则该步依然算送将禁着，不可走。</li>
+      <li><strong>后续走序与结算</strong>：血战模式下，下一手轮到场上既未出手也未被吃的<strong>第三方</strong>（吃将方不会连走两步）；速战模式下，首家出局立刻数子结算。</li>
+    </ul>
+
+    <figure class="fig">
+      <img src="assets/sanguo/08-escape-king-capture.jpg" alt="双被将时杀将解将：吴炮闪将双将，魏炮吃蜀帅落将位收编解将两步实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 8：第 1 步吴炮一举双将魏蜀，轮魏先应将；第 2 步魏炮隔绿炮直接吃掉被将的蜀帅并落到原蜀帅格，蜀出局全军变黑归魏，红车不再将魏，魏成功解将、下步轮吴。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 七、灭国、收编与困毙 -->
+  <section class="chapter" id="sec-7">
+    <div class="chapter-head">
+      <span class="chapter-no">第七章 · 1.5.10 更新</span>
+      <h2>灭国、兵力收编与困毙去向</h2>
+    </div>
+    <p>轮到某一方走棋时，如果它走不出任何合法着法，就会立即出局（帅离场）。根据此刻是否正被将军，分为<strong>将死</strong>与<strong>困毙</strong>两种，两者的残兵归属规则不同：</p>
+
+    <h3>7.1 将死收编：单独将死优先</h3>
+    <p>被将死方的全部存活残兵（帅除外）及所指挥的汉军归战胜方收编。如果场上有多家参与了闪将、架炮台或合力围杀，按以下 <strong>3 级优先序</strong>认定收编者（收编子与汉军均计为指挥方自有兵力）：</p>
+    <ol>
+      <li><strong>唯独能单独将死的一方优先</strong>：分别检验有子正在将军的各方——假设另一方的棋子不攻击，仅凭这一方自己的兵力是否依然能把受害方将死？若只有一方能单独将死，收编权归该方（哪怕最后一手是别人走的）。</li>
+      <li><strong>两方都能单独将死 → 归最后走棋的一方</strong>。</li>
+      <li><strong>两方都不能单独将死（必须两家合力才能困死）→ 最后走棋方若有子直接参与将军则归它，否则归另一方</strong>。</li>
+    </ol>
+
+    <div class="callout">
+      <b class="label">经典战例（借刀杀 / 炮架）：</b>
+      吴走炮只是给蜀炮当了炮架，吴自己的子没有将军魏，只有蜀能单独将死魏 → <strong>收编权归蜀</strong>。再如下方图 9：魏马闪开露出蜀车＋双马杀网同将吴帅，仅靠魏马杀不死吴，仅靠蜀兵力却可独杀 → <strong>虽是魏走末手，吴兵仍归蜀收编</strong>。
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/09-conqueror-solo.jpg" alt="合力将死收编权：魏马闪开蜀车同将死吴，因仅蜀能单独将死，吴卒变红归蜀实盘图解" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 9：魏马跳开露出蜀车与双马杀网将死吴帅；因唯独蜀方能用自有兵力单独将死吴，原吴卒变红归蜀收编。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <h3>7.2 困毙去向：无盟移出 / 有盟看身份</h3>
+    <p>当轮到一方走棋时，它<strong>此刻并没有被将军</strong>，但无论怎么走都会导致被将或无子可动，即为<strong>困毙</strong>。1.5.10 按官方口径区分三种情形：</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>场上同盟状态</th><th>被困毙的是谁</th><th>残兵与汉军去向</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>无联盟</strong>（未结盟或同盟已解体）</td>
+            <td>任意一方</td>
+            <td>被困毙方的全部残兵<strong>直接移出棋盘</strong>（不归任何人收编）。</td>
+          </tr>
+          <tr>
+            <td><strong>有联盟</strong></td>
+            <td>同盟中的某一位盟友</td>
+            <td>其残兵归<strong>非同盟的第三方</strong>收编（哪怕是另一位盟友走子导致其困毙，仍归第三方）；不影响汉军归属。</td>
+          </tr>
+          <tr>
+            <td><strong>有联盟</strong></td>
+            <td>非同盟的第三方（含结盟后指挥汉军方 / 废帝者）</td>
+            <td>其全部残兵连同<strong>所指挥的汉军三车一炮一并移出棋盘</strong>；若汉帝此前留在盘上，则汉帝继续留盘。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/10-stalemate-rules.jpg" alt="1.5.10 困毙残兵与汉军去向对比图解：第三方带汉军困毙全移出 vs 盟友困毙双士归第三方" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 10：左为带汉军的第三方魏被困毙，魏残兵与黑汉三车一炮全部移出，唯金黄汉帝留盘；右为魏蜀盟友之一的魏被困毙，魏双士变绿归非同盟第三方吴收编。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+
+    <p><strong>一手同时将死两家（极少见）</strong>：按当前行棋次序先后判出局；血战模式下最后存活的一方直接获胜，速战模式下第一家出局瞬间立刻结算。</p>
+  </section>
+
+  <!-- 八、两种玩法与计分 -->
+  <section class="chapter" id="sec-8">
+    <div class="chapter-head">
+      <span class="chapter-no">第八章 · 1.5.10 更新</span>
+      <h2>两种玩法：血战到底 vs 速战速决</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>对比维度</th><th>血战到底（经典推荐）</th><th>速战速决（快节奏）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>结束条件</strong></td><td>一直下到场上<strong>仅剩最后一方</strong>时分出胜负（或触发白衣渡江）。</td><td><strong>第一家出局（将死或困毙）瞬间</strong>全盘立刻结束（或触发白衣渡江）。</td></tr>
+          <tr><td><strong>胜负判定</strong></td><td>最后存活者为冠军，其余按出局先后倒序排名。</td><td>对比剩余两家盘面存活棋子总数：<strong>子多者胜，子数相同判和棋</strong>。</td></tr>
+          <tr><td><strong>计子方式</strong></td><td>无需计子。</td><td>本版采用<strong>等子计数</strong>：帅、车、马、炮、相、士、兵每个存活子均计 <strong>1 子</strong>（含收编子与所指挥的汉军三车一炮）；<strong>1.5.10 明确汉帝不计入任何一方子数</strong>。</td></tr>
+          <tr><td><strong>适合场景</strong></td><td>纵横捭阖、反转翻盘、体验完整三国残局收编博弈。</td><td>节奏明快，适合碎片时间一局决胜。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="fig">
+      <img src="assets/sanguo/11-quick-mode.jpg" alt="速战速决等子计数且汉帝不算实盘图解：蜀 8 子胜魏 7 子" width="1440" height="840" loading="lazy">
+      <figcaption>
+        <span>图 11：速战速决下黑汉车将死吴帅立刻结算——蜀方存 8 子，魏方存 7 子（含黑汉三车一炮，金黄汉帝不算子），蜀 8:7 获胜。</span>
+        <span class="zoom-tip">点击放大</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 九、在线对战规则 -->
+  <section class="chapter" id="sec-9">
+    <div class="chapter-head">
+      <span class="chapter-no">第九章</span>
+      <h2>人机、匹配与好友房对局规则</h2>
+    </div>
+    <div class="rule-grid">
+      <div class="rule-box">
+        <h4>步时与超时 / 断线托管</h4>
+        <ul>
+          <li><strong>联机与热座</strong>：每步限时 <strong>60 秒</strong>（联机另设 <strong>30 秒</strong>网络宽限）。</li>
+          <li><strong>超时或断线</strong>：由 AI 自动接管代走，<strong>不直接判负</strong>，对局照常进行；掉线玩家可随时重连回归。</li>
+          <li><strong>人机对战</strong>：不限步时，提供三档难度，可选任意阵营（不计排行榜积分）。</li>
+        </ul>
+      </div>
+      <div class="rule-box">
+        <h4>投降、悔棋与协商求和</h4>
+        <ul>
+          <li><strong>联机投降</strong>：立刻判负退场并按离场先后定名次；随后由 AI 代替走完，<strong>盘面局势保持原样</strong>（同盟不解散、汉军不动、子力不动）。</li>
+          <li><strong>协商悔棋</strong>：需全部存活真人对手同意（AI 自动同意），消耗 1 张悔棋卡并给每位存活对手 1000 金币，退回己方上一手之前。</li>
+          <li><strong>协商求和</strong>：需全部存活真人同意（20 秒无回应视作拒绝，被拒后 60 秒冷却）；和棋存活方 0 分。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout green">
+      <b class="label">匹配赛与好友房首局积分：</b>
+      常规对局：<strong>第 1 名 +2 分 · 第 2 名 +1 分 · 第 3 名 −1 分</strong>（和棋活家 0 分）。<br>
+      白衣渡江：<strong>吴国第 1 名 +2 分 · 魏与蜀并列第 3 名各 −1 分（无第 2 名）</strong>。<br>
+      血战到底与速战速决各自独立排行；好友房从第 2 局起不计分，放心切磋。
+    </div>
+  </section>
+
+  <!-- 十、FAQ -->
+  <section class="chapter" id="faq">
+    <div class="chapter-head">
+      <span class="chapter-no">第十章</span>
+      <h2>常见疑问速查（FAQ）</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Q1：为什么我的马已经跳到结盟点上了，却没有结盟？</summary>
+        <p>请检查四项前提：① 是不是跳到了<strong>自己国家</strong>的结盟点（必须跳他国点）？② 之前是不是已经有人结盟或废过帝了（全盘仅一次外交）？③ <strong>场上是不是已经有一家出局了</strong>（1.5.10 起仅剩两家时结盟点自动失效，但仍可马踏汉帝废帝）？④ 必须是用「马」跳上去，车炮兵踩点无效。</p>
+      </details>
+      <details>
+        <summary>Q2：结盟以后，汉军三车一炮变成谁的颜色？汉帝还能被吃吗？</summary>
+        <p>结盟或废帝激活后，汉军三车一炮会<strong>直接变成当前指挥方的颜色</strong>（黑/红/绿），方便识别敌我；<strong>汉帝始终保持金黄色</strong>。如果是先结盟，汉帝永久留在盘上且<strong>永不能移动、不可再被吃</strong>，可以一直拿来当阻挡或炮架；如果是先被马踏废帝，则汉帝离场。</p>
+      </details>
+      <details>
+        <summary>Q3：魏蜀已经结盟了，怎么我挪开中线子直接判吴赢了？</summary>
+        <p>这就是 1.5.10 新增对齐官方的<strong>白衣渡江扩展规则</strong>：只要三家俱在，魏帅与蜀帅同线无隔照面就判吴胜。魏蜀未结盟时互为敌方，系统会拦下自走照面（送将禁着）；但<strong>魏蜀结盟后不再拦截</strong>，一旦失手拆掉两帅间最后一个挡子，同样会触发白衣渡江直接判吴国独赢（魏蜀并列第 3 名）。</p>
+      </details>
+      <details>
+        <summary>Q4：收编来的棋子怎么走？能不能吃原属国的盟友？</summary>
+        <p>所有敌我关系和同盟约束一律按<strong>当前新主人</strong>算（不再沿用原属国旧盟约）。走法上：士仍限原九宫、相仍不出原国界、炮无开局限制；而<strong>1.5.10 起收编来的兵/卒按新主人的方向前进，并按新主人的国界线判断能不能四向走</strong>。</p>
+      </details>
+      <details>
+        <summary>Q5：为什么明明是我走出了将死的最后一手，残兵却被别家收编走了？</summary>
+        <p>按 1.5.10 <strong>「单独将死优先」</strong>规则，如果最后一步只是闪开路线或替别人架炮台，仅凭你自己的兵力并不能单独将死受害方，而另一家凭自己兵力就可以独自将死对方，那么收编权归能单独将死的那一方（见图 9）。只有两方都能单杀时，才归最后走棋方。</p>
+      </details>
+      <details>
+        <summary>Q6：联机局里有人投降了，我们的联盟会解散吗？汉军会消失吗？</summary>
+        <p>不会。联机投降只是该玩家提前判负退场并按离场先后锁定名次，之后系统由 AI 接替其把棋下完，<strong>棋盘上的兵力、同盟关系和汉军归属完全保持原样</strong>，不破坏其余玩家的正常对局节奏。</p>
+      </details>
+      <details>
+        <summary>Q7：速战速决里，汉帝和汉军怎么算子数？车和兵的分值一样吗？</summary>
+        <p>汉军三车一炮在激活后计入其指挥方的存活子数；<strong>金黄汉帝永远不计入任何一方子数</strong>。本游戏速战速决采用简洁明了的<strong>等子计数</strong>——帅、车、马、炮、相、士、兵无论大小每子都计 1，谁存活的子总数多就获胜，总数相同判和棋。</p>
+      </details>
+      <details>
+        <summary>Q8：如果三家都在，长将或循环走子会判负/判和吗？</summary>
+        <p>当前版本暂未启用长将判负和自动自然和棋判定；联机对局若双方陷入僵持，可直接点击界面上的「求和」发起协商和棋。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 底部操作栏 -->
+  <div class="back-bar">
+    <a class="btn btn-primary" href="#changelog">回到 1.5.10 新规一览</a>
+    <a class="btn btn-ghost" href="index.html">返回三友棋官网首页</a>
+  </div>
+
+</div>
+
+<footer>
+  <a href="index.html">首页</a> · <a href="sanguo-rules.html">三国演弈规则</a> · <a href="index.html#contributors">贡献排行榜</a> · <a href="index.html#coffee">请开发者喝杯咖啡</a><br>
+  微信里搜索「三友棋」即可免费开玩 · 本站为静态页面，不收集个人信息、不使用 cookie。<br>
+  © 2026 重庆轩蕊信息技术有限公司
+</footer>
+
+<!-- 轻量图片放大灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="棋盘图放大查看">
+  <button class="lb-close" id="lb-close" aria-label="关闭">×</button>
+  <img id="lb-img" alt="">
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+(function () {
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  function close() { lb.classList.remove('open'); lbImg.removeAttribute('src'); }
+  document.querySelectorAll('.fig img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      var cap = img.parentElement.querySelector('figcaption span');
+      lbCap.textContent = cap ? cap.textContent : img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', close);
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>
